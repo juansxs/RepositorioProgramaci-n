@@ -6,7 +6,7 @@ import java.util.Arrays;
 public class ProgramacionEnParejas18Noviembre {
     public static void main(String[] args) {
         int[] array = { 1, 2, 3, 4, 5, 6, 7};
-        System.out.println(buscar(array, 1));
+        System.out.println("La clave esta en la posición: " + buscar(array, 1));
         System.out.println(Arrays.toString(eliminarPorPosicion((array), 4)));
 
     }
@@ -24,7 +24,7 @@ public class ProgramacionEnParejas18Noviembre {
 
         int[] tAux = new int[t.length - 1];
 
-        if (pos < 0 || pos > t.length) {
+        if (pos < 0 || pos >= t.length) {
             return t;
         } else {
 
