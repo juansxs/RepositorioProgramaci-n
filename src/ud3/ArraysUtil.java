@@ -416,5 +416,24 @@ public class ArraysUtil {
         imprimir(eliminarValores(numeros, 15));
 
     }
-
+    
+    public  static void imprimirMatriz(int[][] datos) {
+        for (int i = 0; i < datos.length; i++) {
+            for (int j = 0; j < datos[i].length; j++) {
+                System.out.printf("%4d", datos[i][j]);
+            }
+            System.out.println();
+        }
+    }
+    
+    public static int[][] matrizAleatoria(int numFilas, int numColumnas) {
+        Random rnd = new Random(1);
+        int t[][] = new int[numFilas][numColumnas];
+        for (int i = 0; i < t.length; i++) {
+            for (int j = 0; j < t[i].length; j++) {
+                t[i][j] = rnd.nextInt(10) + 1;
+            }
+        }
+        return t;
+    }
 }
