@@ -12,14 +12,14 @@ public class SinVocales {
         System.out.println("Introduce una frase para saber cuantos espacios tiene: ");
         String frase = sc.nextLine();
         sc.close();
-        System.out.println(sinVocales(frase));
+        System.out.println();
     }
-    static String sinVocales(String cad) {
-        StringBuilder fraseADevolver = "";
-        for (int i = 0; i < cad.length(); i++) {
-            if (StringUtil.esVocal(cad.charAt(i))) {
-                cad = cad.charAt(i) = ' ';
-            }
-        }
-    }
+   // static String sinVocales(String cad) {
+        //StringBuilder fraseADevolver = "";
+    //    for (int i = 0; i < cad.length(); i++) {
+     //       if (StringUtil.esVocal(cad.charAt(i))) {
+                //cad = cad.charAt(i) = ' ';
+           // }
+        //}
+    //}
 }
