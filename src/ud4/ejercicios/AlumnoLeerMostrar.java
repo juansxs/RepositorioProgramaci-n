@@ -37,6 +37,7 @@ public class AlumnoLeerMostrar {
         Scanner sc = new Scanner(System.in);
         Alumno alumno = leerAlumno(sc);
         mostrar(alumno);
+        mostrarOrdenado(alumno);
         sc.close();
     }
 
@@ -61,5 +62,8 @@ public class AlumnoLeerMostrar {
 
     }
 
+    public static void mostrarOrdenado(Alumno alumno) {
+        System.out.println("Nombre del alumno ordenado: " + alumno.apellido1 + " " + alumno.apellido2 +" "+ alumno.nombre);
+    }
 
 }
